@@ -1,0 +1,4 @@
+node_modules
+token.env
+state.json
+publicdata.json
